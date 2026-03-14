@@ -1,0 +1,189 @@
+{
+  "ensemble_timestamp": "2026-03-11T18:16:53.397745",
+  "strategies": [
+    {
+      "name": "Momentum",
+      "type": "MomentumStrategy"
+    },
+    {
+      "name": "Trend",
+      "type": "TrendStrategy"
+    },
+    {
+      "name": "Breakout",
+      "type": "BreakoutStrategy"
+    },
+    {
+      "name": "Volume",
+      "type": "VolumeStrategy"
+    }
+  ],
+  "weights": [
+    0.3,
+    0.3,
+    0.2,
+    0.2
+  ],
+  "buy_threshold": 0.3,
+  "sell_threshold": -0.3,
+  "performance": {
+    "Momentum": {
+      "signals": 4,
+      "accuracy": 0.0
+    },
+    "Trend": {
+      "signals": 4,
+      "accuracy": 0.0
+    },
+    "Breakout": {
+      "signals": 4,
+      "accuracy": 0.0
+    },
+    "Volume": {
+      "signals": 4,
+      "accuracy": 0.0
+    }
+  },
+  "recent_history": [
+    {
+      "final_signal": "HOLD",
+      "confidence": 0.34,
+      "weighted_score": 0.13,
+      "strategy_votes": {
+        "Momentum": "HOLD",
+        "Trend": "BUY",
+        "Breakout": "HOLD",
+        "Volume": "HOLD"
+      },
+      "strategy_details": {
+        "Momentum": {
+          "signal": "HOLD",
+          "confidence": 0.3,
+          "reason": "Neutral momentum (RSI: 51.6)"
+        },
+        "Trend": {
+          "signal": "BUY",
+          "confidence": 0.43331025266100076,
+          "reason": "Bullish trend: MA20 (91.7) > MA50 (91.4)"
+        },
+        "Breakout": {
+          "signal": "HOLD",
+          "confidence": 0.3,
+          "reason": "No clear breakout pattern"
+        },
+        "Volume": {
+          "signal": "HOLD",
+          "confidence": 0.3,
+          "reason": "Normal volume activity (Vol: 1.8x avg)"
+        }
+      },
+      "reasoning": "Ensemble decision: HOLD. Strategy votes - BUY: 1, SELL: 0, HOLD: 3. ",
+      "timestamp": "2026-03-11T18:16:53.320167"
+    },
+    {
+      "final_signal": "HOLD",
+      "confidence": 0.393,
+      "weighted_score": 0.183,
+      "strategy_votes": {
+        "Momentum": "HOLD",
+        "Trend": "BUY",
+        "Breakout": "HOLD",
+        "Volume": "HOLD"
+      },
+      "strategy_details": {
+        "Momentum": {
+          "signal": "HOLD",
+          "confidence": 0.3,
+          "reason": "Neutral momentum (RSI: 54.4)"
+        },
+        "Trend": {
+          "signal": "BUY",
+          "confidence": 0.610270212327125,
+          "reason": "Bullish trend: MA20 (94.4) > MA50 (92.5)"
+        },
+        "Breakout": {
+          "signal": "HOLD",
+          "confidence": 0.3,
+          "reason": "No clear breakout pattern"
+        },
+        "Volume": {
+          "signal": "HOLD",
+          "confidence": 0.3,
+          "reason": "Normal volume activity (Vol: 1.2x avg)"
+        }
+      },
+      "reasoning": "Ensemble decision: HOLD. Strategy votes - BUY: 1, SELL: 0, HOLD: 3. Key insights: Trend: Bullish trend: MA20 (94.4) > MA50 (92.5)",
+      "timestamp": "2026-03-11T18:16:53.349481"
+    },
+    {
+      "final_signal": "HOLD",
+      "confidence": 0.38,
+      "weighted_score": 0.14,
+      "strategy_votes": {
+        "Momentum": "HOLD",
+        "Trend": "HOLD",
+        "Breakout": "BUY",
+        "Volume": "HOLD"
+      },
+      "strategy_details": {
+        "Momentum": {
+          "signal": "HOLD",
+          "confidence": 0.3,
+          "reason": "Neutral momentum (RSI: 63.5)"
+        },
+        "Trend": {
+          "signal": "HOLD",
+          "confidence": 0.3,
+          "reason": "Sideways trend or mixed signals"
+        },
+        "Breakout": {
+          "signal": "BUY",
+          "confidence": 0.7,
+          "reason": "Breakout detected"
+        },
+        "Volume": {
+          "signal": "HOLD",
+          "confidence": 0.3,
+          "reason": "Normal volume activity (Vol: 0.8x avg)"
+        }
+      },
+      "reasoning": "Ensemble decision: HOLD. Strategy votes - BUY: 1, SELL: 0, HOLD: 3. Key insights: Breakout: Breakout detected",
+      "timestamp": "2026-03-11T18:16:53.373676"
+    },
+    {
+      "final_signal": "HOLD",
+      "confidence": 0.34,
+      "weighted_score": 0.13,
+      "strategy_votes": {
+        "Momentum": "HOLD",
+        "Trend": "BUY",
+        "Breakout": "HOLD",
+        "Volume": "HOLD"
+      },
+      "strategy_details": {
+        "Momentum": {
+          "signal": "HOLD",
+          "confidence": 0.3,
+          "reason": "Neutral momentum (RSI: 51.6)"
+        },
+        "Trend": {
+          "signal": "BUY",
+          "confidence": 0.4333102526609992,
+          "reason": "Bullish trend: MA20 (91.7) > MA50 (91.4)"
+        },
+        "Breakout": {
+          "signal": "HOLD",
+          "confidence": 0.3,
+          "reason": "No clear breakout pattern"
+        },
+        "Volume": {
+          "signal": "HOLD",
+          "confidence": 0.3,
+          "reason": "Normal volume activity (Vol: 1.8x avg)"
+        }
+      },
+      "reasoning": "Ensemble decision: HOLD. Strategy votes - BUY: 1, SELL: 0, HOLD: 3. ",
+      "timestamp": "2026-03-11T18:16:53.397315"
+    }
+  ]
+}

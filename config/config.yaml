@@ -1,0 +1,31 @@
+data:
+  source: nse
+  update_frequency: daily
+  batch_size: 100
+
+analysis:
+  technical_indicators:
+    - RSI
+    - MACD
+    - BB
+    - ATR
+  fundamental_metrics:
+    - PE_ratio
+    - PB_ratio
+    - ROE
+    - debt_to_equity
+
+portfolio:
+  core:
+    frequency: monthly
+    max_stocks: 10
+    min_score: 75
+  satellite:
+    frequency: weekly
+    max_stocks: 5
+    min_score: 70
+
+ml:
+  model_type: xgboost
+  retrain_frequency: weekly
+  features_count: 50

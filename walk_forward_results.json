@@ -1,0 +1,279 @@
+{
+  "walk_forward_timestamp": "2026-03-11T17:37:39.507194",
+  "optimization_parameters": {
+    "initial_capital": 100000,
+    "train_years": 2,
+    "test_years": 1,
+    "step_months": 6
+  },
+  "performance_summary": {
+    "total_windows": 4,
+    "successful_windows": 4,
+    "average_test_return": -0.034980176007083724,
+    "std_test_return": 0.00922088267398287,
+    "best_test_return": -0.023473401317073875,
+    "worst_test_return": -0.04898590160023698,
+    "average_train_return": 0.01144039775017627,
+    "average_degradation": 0.04642057375725999,
+    "overfitting_ratio": 4.057601385104356,
+    "worst_drawdown": 0.061072501674609626,
+    "average_drawdown": 0.052228464933711166,
+    "positive_windows": 0,
+    "consistency_score": 0.0,
+    "sharpe_ratio": -3.7935821595238215,
+    "window_results": [
+      {
+        "window_id": 1,
+        "train_period": "2020-01-01 to 2022-01-01",
+        "test_period": "2022-01-01 to 2023-01-01",
+        "train_start": "2020-01-01",
+        "train_end": "2022-01-01",
+        "test_start": "2022-01-01",
+        "test_end": "2023-01-01",
+        "train_return": 0.01413540480637952,
+        "train_drawdown": 0.038565079935822776,
+        "train_trades": 58,
+        "best_parameters": {
+          "stop_loss_pct": 0.1,
+          "target_pct": 0.12,
+          "max_positions": 2,
+          "holding_days": 20
+        },
+        "test_return": -0.04898590160023698,
+        "test_drawdown": 0.061072501674609626,
+        "test_trades": 40,
+        "test_win_rate": 0.425,
+        "test_profit_factor": 0.9420382740106535,
+        "return_degradation": 0.06312130640661649,
+        "drawdown_increase": 0.02250742173878685
+      },
+      {
+        "window_id": 2,
+        "train_period": "2020-07-01 to 2022-07-01",
+        "test_period": "2022-07-01 to 2023-07-01",
+        "train_start": "2020-07-01",
+        "train_end": "2022-07-01",
+        "test_start": "2022-07-01",
+        "test_end": "2023-07-01",
+        "train_return": 0.014135423536521849,
+        "train_drawdown": 0.03856507924759863,
+        "train_trades": 58,
+        "best_parameters": {
+          "stop_loss_pct": 0.1,
+          "target_pct": 0.12,
+          "max_positions": 2,
+          "holding_days": 20
+        },
+        "test_return": -0.035781324629289304,
+        "test_drawdown": 0.049546524665896076,
+        "test_trades": 34,
+        "test_win_rate": 0.4411764705882353,
+        "test_profit_factor": 0.9330909416401996,
+        "return_degradation": 0.04991674816581115,
+        "drawdown_increase": 0.010981445418297445
+      },
+      {
+        "window_id": 3,
+        "train_period": "2021-01-01 to 2023-01-01",
+        "test_period": "2023-01-01 to 2024-01-01",
+        "train_start": "2021-01-01",
+        "train_end": "2023-01-01",
+        "test_start": "2023-01-01",
+        "test_end": "2024-01-01",
+        "train_return": 0.014135346410353668,
+        "train_drawdown": 0.038565132225031364,
+        "train_trades": 58,
+        "best_parameters": {
+          "stop_loss_pct": 0.1,
+          "target_pct": 0.12,
+          "max_positions": 2,
+          "holding_days": 20
+        },
+        "test_return": -0.03168007648173472,
+        "test_drawdown": 0.04934581094783094,
+        "test_trades": 30,
+        "test_win_rate": 0.43333333333333335,
+        "test_profit_factor": 0.9554296698157921,
+        "return_degradation": 0.04581542289208839,
+        "drawdown_increase": 0.010780678722799579
+      },
+      {
+        "window_id": 4,
+        "train_period": "2021-07-01 to 2023-07-01",
+        "test_period": "2023-07-01 to 2024-07-01",
+        "train_start": "2021-07-01",
+        "train_end": "2023-07-01",
+        "test_start": "2023-07-01",
+        "test_end": "2024-07-01",
+        "train_return": 0.0033554162474500483,
+        "train_drawdown": 0.0383709420605846,
+        "train_trades": 56,
+        "best_parameters": {
+          "stop_loss_pct": 0.1,
+          "target_pct": 0.12,
+          "max_positions": 2,
+          "holding_days": 20
+        },
+        "test_return": -0.023473401317073875,
+        "test_drawdown": 0.048949022446508006,
+        "test_trades": 25,
+        "test_win_rate": 0.48,
+        "test_profit_factor": 0.8212124743284189,
+        "return_degradation": 0.026828817564523925,
+        "drawdown_increase": 0.010578080385923408
+      }
+    ]
+  },
+  "window_results": [
+    {
+      "window_id": 1,
+      "train_period": "2020-01-01 to 2022-01-01",
+      "test_period": "2022-01-01 to 2023-01-01",
+      "train_start": "2020-01-01",
+      "train_end": "2022-01-01",
+      "test_start": "2022-01-01",
+      "test_end": "2023-01-01",
+      "train_return": 0.01413540480637952,
+      "train_drawdown": 0.038565079935822776,
+      "train_trades": 58,
+      "best_parameters": {
+        "stop_loss_pct": 0.1,
+        "target_pct": 0.12,
+        "max_positions": 2,
+        "holding_days": 20
+      },
+      "test_return": -0.04898590160023698,
+      "test_drawdown": 0.061072501674609626,
+      "test_trades": 40,
+      "test_win_rate": 0.425,
+      "test_profit_factor": 0.9420382740106535,
+      "return_degradation": 0.06312130640661649,
+      "drawdown_increase": 0.02250742173878685
+    },
+    {
+      "window_id": 2,
+      "train_period": "2020-07-01 to 2022-07-01",
+      "test_period": "2022-07-01 to 2023-07-01",
+      "train_start": "2020-07-01",
+      "train_end": "2022-07-01",
+      "test_start": "2022-07-01",
+      "test_end": "2023-07-01",
+      "train_return": 0.014135423536521849,
+      "train_drawdown": 0.03856507924759863,
+      "train_trades": 58,
+      "best_parameters": {
+        "stop_loss_pct": 0.1,
+        "target_pct": 0.12,
+        "max_positions": 2,
+        "holding_days": 20
+      },
+      "test_return": -0.035781324629289304,
+      "test_drawdown": 0.049546524665896076,
+      "test_trades": 34,
+      "test_win_rate": 0.4411764705882353,
+      "test_profit_factor": 0.9330909416401996,
+      "return_degradation": 0.04991674816581115,
+      "drawdown_increase": 0.010981445418297445
+    },
+    {
+      "window_id": 3,
+      "train_period": "2021-01-01 to 2023-01-01",
+      "test_period": "2023-01-01 to 2024-01-01",
+      "train_start": "2021-01-01",
+      "train_end": "2023-01-01",
+      "test_start": "2023-01-01",
+      "test_end": "2024-01-01",
+      "train_return": 0.014135346410353668,
+      "train_drawdown": 0.038565132225031364,
+      "train_trades": 58,
+      "best_parameters": {
+        "stop_loss_pct": 0.1,
+        "target_pct": 0.12,
+        "max_positions": 2,
+        "holding_days": 20
+      },
+      "test_return": -0.03168007648173472,
+      "test_drawdown": 0.04934581094783094,
+      "test_trades": 30,
+      "test_win_rate": 0.43333333333333335,
+      "test_profit_factor": 0.9554296698157921,
+      "return_degradation": 0.04581542289208839,
+      "drawdown_increase": 0.010780678722799579
+    },
+    {
+      "window_id": 4,
+      "train_period": "2021-07-01 to 2023-07-01",
+      "test_period": "2023-07-01 to 2024-07-01",
+      "train_start": "2021-07-01",
+      "train_end": "2023-07-01",
+      "test_start": "2023-07-01",
+      "test_end": "2024-07-01",
+      "train_return": 0.0033554162474500483,
+      "train_drawdown": 0.0383709420605846,
+      "train_trades": 56,
+      "best_parameters": {
+        "stop_loss_pct": 0.1,
+        "target_pct": 0.12,
+        "max_positions": 2,
+        "holding_days": 20
+      },
+      "test_return": -0.023473401317073875,
+      "test_drawdown": 0.048949022446508006,
+      "test_trades": 25,
+      "test_win_rate": 0.48,
+      "test_profit_factor": 0.8212124743284189,
+      "return_degradation": 0.026828817564523925,
+      "drawdown_increase": 0.010578080385923408
+    }
+  ],
+  "optimization_history": [
+    {
+      "train_period": "2020-01-01 to 2022-01-01",
+      "best_parameters": {
+        "stop_loss_pct": 0.1,
+        "target_pct": 0.12,
+        "max_positions": 2,
+        "holding_days": 20
+      },
+      "train_return": 0.01413540480637952,
+      "train_drawdown": 0.038565079935822776,
+      "train_trades": 58
+    },
+    {
+      "train_period": "2020-07-01 to 2022-07-01",
+      "best_parameters": {
+        "stop_loss_pct": 0.1,
+        "target_pct": 0.12,
+        "max_positions": 2,
+        "holding_days": 20
+      },
+      "train_return": 0.014135423536521849,
+      "train_drawdown": 0.03856507924759863,
+      "train_trades": 58
+    },
+    {
+      "train_period": "2021-01-01 to 2023-01-01",
+      "best_parameters": {
+        "stop_loss_pct": 0.1,
+        "target_pct": 0.12,
+        "max_positions": 2,
+        "holding_days": 20
+      },
+      "train_return": 0.014135346410353668,
+      "train_drawdown": 0.038565132225031364,
+      "train_trades": 58
+    },
+    {
+      "train_period": "2021-07-01 to 2023-07-01",
+      "best_parameters": {
+        "stop_loss_pct": 0.1,
+        "target_pct": 0.12,
+        "max_positions": 2,
+        "holding_days": 20
+      },
+      "train_return": 0.0033554162474500483,
+      "train_drawdown": 0.0383709420605846,
+      "train_trades": 56
+    }
+  ]
+}
